@@ -1,0 +1,6 @@
+*.class
+*.o
+*.tar
+*.tar.gz
+.DS_Store
+a.out
